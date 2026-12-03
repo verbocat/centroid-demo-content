@@ -2,7 +2,7 @@
   "nav": { "product": "Produkt", "pricing": "Preise", "docs": "Dokumentation", "signIn": "Anmelden", "startFree": "Kostenlos starten" },
   "hero": {
     "badge": "Neu: Team-Arbeitsbereiche",
-    "title": "Schneller ausliefern mit einem gemeinsamen Arbeitsbereich",
+    "title": "Schneller liefern mit einem gemeinsamen Raum",
     "subtitle": "Planen, erstellen und überprüfen Sie gemeinsam. Northwind hält jedes Projekt, jede Datei und jede Unterhaltung an einem Ort.",
     "cta": "Loslegen",
     "secondary": "Demo ansehen"
