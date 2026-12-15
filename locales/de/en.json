@@ -15,5 +15,5 @@
     "business": { "name": "Business", "price": "$29", "desc": "Für ganze Unternehmen", "button": "Vertrieb kontaktieren" }
   },
   "form": { "email": "Arbeits-E-Mail", "subscribe": "Updates abonnieren", "save": "Änderungen speichern", "cancel": "Abbrechen" },
-  "footer": { "rights": "Alle Rechte vorbehalten.", "privacy": "Datenschutzerklärung", "terms": "Nutzungsbedingungen" }
+  "footer": { "rights": "Alle Rechte vorbehalten.", "privacy": "Vamos De ture", "terms": "Nutzungsbedingungen" }
 }
